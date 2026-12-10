@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173d35">
+    <title>島嶼漫遊｜臺灣旅行指南</title>
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+          <a class="navbar-brand" href="#top" aria-label="島嶼漫遊首頁">
+            <span class="brand-mark"><i class="fa-solid fa-paper-plane"></i></span>
+            <span>島嶼漫遊</span>
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+              <li class="nav-item"><a class="nav-link active" href="#top">探索</a></li>
+              <li class="nav-item"><a class="nav-link" href="#destinations">目的地</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about">關於我們</a></li>
+              <li class="nav-item ms-lg-3">
+                <a class="btn btn-nav" href="#destinations">尋找旅程 <i class="fa-solid fa-arrow-right-long"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> FORMOSA TRAVEL GUIDE</p>
+          <h1>慢下來，<br>遇見臺灣的<span>風景。</span></h1>
+          <p class="hero-description">從山海秘境到城市街巷，蒐集 20 個值得停留的地方，讓每一次出發都有新的故事。</p>
+        </div>
+
+        <form class="search-panel" id="searchForm">
+          <label for="keyword"><i class="fa-solid fa-location-dot"></i> 目的地</label>
+          <input id="keyword" type="search" placeholder="搜尋城市或景點">
+          <span class="search-divider"></span>
+          <label for="category"><i class="fa-solid fa-sliders"></i> 主題</label>
+          <select id="category">
+            <option value="all">全部主題</option>
+            <option value="自然">自然山海</option>
+            <option value="文化">文化歷史</option>
+            <option value="城市">城市漫遊</option>
+            <option value="樂活">樂活美食</option>
+          </select>
+          <button type="submit" class="search-button" aria-label="搜尋"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </form>
+      </div>
+      <div class="hero-orb hero-orb-one"></div>
+      <div class="hero-orb hero-orb-two"></div>
+    </header>
+
+    <main>
+      <section class="destinations-section" id="destinations">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">精選行程</p>
+              <h2>尋找下一個故事</h2>
+            </div>
+            <div class="filter-tabs" role="group" aria-label="目的地分類">
+              <button class="filter-tab active" data-filter="all">全部</button>
+              <button class="filter-tab" data-filter="自然">自然山海</button>
+              <button class="filter-tab" data-filter="文化">文化歷史</button>
+              <button class="filter-tab" data-filter="城市">城市漫遊</button>
+              <button class="filter-tab" data-filter="樂活">樂活美食</button>
+            </div>
+          </div>
+
+          <div class="destination-grid" id="destinationGrid" aria-live="polite"></div>
+          <p class="empty-state d-none" id="emptyState">沒有找到符合的目的地，試試其他關鍵字吧。</p>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="container about-grid">
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85" alt="山景湖泊">
+            <div class="image-caption"><strong>20</strong><span>個值得<br>慢遊的地方</span></div>
+          </div>
+          <div class="about-copy">
+            <p class="section-kicker">關於島嶼漫遊</p>
+            <h2>旅行，不只是抵達<br>更是遇見。</h2>
+            <p>我們整理臺灣各地的自然風光、文化場景與在地滋味，用更從容的節奏，陪你規劃每一段難忘的旅程。</p>
+            <div class="about-features">
+              <div><i class="fa-solid fa-map-location-dot"></i><span><strong>精選路線</strong><small>從熱門到秘境</small></span></div>
+              <div><i class="fa-solid fa-camera-retro"></i><span><strong>美景指南</strong><small>值得停下來拍照</small></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <a class="navbar-brand footer-brand" href="#top"><span class="brand-mark"><i class="fa-solid fa-paper-plane"></i></span><span>島嶼漫遊</span></a>
+        <p>© 2026 島嶼漫遊｜走一段自己的路</p>
+        <a href="#top" class="back-top" aria-label="回到頁首"><i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </footer>
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
